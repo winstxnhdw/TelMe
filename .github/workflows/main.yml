@@ -35,6 +35,7 @@ jobs:
           path: dist/Setup.exe
 
   release:
+    if: github.ref == 'refs/heads/main'
     needs: build
     uses: winstxnhdw/actions/.github/workflows/release.yml@main
     with:
