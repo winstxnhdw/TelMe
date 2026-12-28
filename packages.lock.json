@@ -4,9 +4,9 @@
     "net9.0-windows7.0": {
       "CliWrap": {
         "type": "Direct",
-        "requested": "[3.7.1, )",
-        "resolved": "3.7.1",
-        "contentHash": "2f5L/wjalAisJ9NEu9o5liobQQji47evLOYLf2kk1y/MGLmTZWDfGR0d8C5lNuJtUiHCZzBoTfJbizQHZ2rFaw=="
+        "requested": "[3.12.1, )",
+        "resolved": "3.12.1",
+        "contentHash": "hUtOhrMFX0glcTicUsW4q/J4gK3RnvMItSgKyCTOu+zdcZ6OV4qHbqSO9reetHFtX3yCI9AuvRp328BHaIC+PQ=="
       },
       "Microsoft.Extensions.Configuration.Ini": {
         "type": "Direct",
